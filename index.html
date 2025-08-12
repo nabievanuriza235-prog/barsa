@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body class="bg-dark text-white" >
+
+    <header class="container d-flex justify-content-between mb-5 ">
+        <div><img src="" alt="..."></div>
+        <div>
+            <button class="btn-danger">Home</button>
+            <button class="btn btn-custom">API</button>
+        </div>
+        <style>
+  .btn-custom {
+    color: white;
+  }
+
+  .btn-custom:hover {
+    background-color: #dc3545; 
+  }
+  .btn-danger{
+    border-radius: 5px;
+    height: 38px;
+  }
+</style>
+
+    </header>
+    <div style="text-align: center" class="container mb-5 ">
+        <h2 class="text-center">Welcome to TheMealDB</h2>
+        <p class="text-center ">
+            Welcome to TheMealDB :An open ,crowd-sourced data baseof recipes from around the world.
+        </p>
+        <p class="text-center ">
+            We offer a free recipe API for anyone wanting to use it,with additional premium features if required.
+        </p>
+        <button id="free-btn" class="btn btn-success "> Free API</button>
+        <button id="go-btn" class="btn btn-warning">Go premium</button>
+        <p class="text-center">Click above to upgrade the free Recipe API to premium for $10 lifetime one-off <br>
+            Currently 93 supporters.</p>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center;align-items: flex-start;margin-top: -200px;margin-left: 130px;margin-right:230px;" class="">
+        <img src="https://www.themealdb.com/images/meal-icon.png" alt="">
+        <img src="https://www.themealdb.com/images/meal-icon.png" alt="">
+    </div>
+    <div id="foods" class="d-flex gap-3 container flex-wrap "></div>
+    <footer>
+        <h2 class="">Browse Country</h2>
+        <div class="flags"></div>
+    </footer>
+    <script src="./index.js"></script>
+    <div class="flags"></div>
+</body>
+</html>
